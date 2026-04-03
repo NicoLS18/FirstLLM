@@ -1,3 +1,4 @@
 .env
+docs.env
 venv
-__pycache__docs.env
+__pycache__
